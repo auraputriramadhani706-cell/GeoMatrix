@@ -1,0 +1,44 @@
+=== GEOMATRIX | DEMO MINGGU 2 ===
+Objek: Huruf L | Transformasi: scaling (2, 2)
+
+Matriks koordinat awal P:
+  [0, 4, 4, 1, 1, 0]
+  [0, 0, 1, 1, 5, 5]
+Matriks transformasi T:
+  [2, 0]
+  [0, 2]
+Hasil P' = T P:
+  [0, 8, 8, 2, 2, 0]
+  [0, 0, 2, 2, 10, 10]
+Determinan T = 4
+Luas awal = 8
+Luas akhir = 32
+Faktor luas = 4
+Rank T = 2
+
+Langkah OBE:
+R1 <- R1 / (2)
+  [1, 0]
+  [0, 2]
+R2 <- R2 / (2)
+  [1, 0]
+  [0, 1]
+RREF:
+  [1, 0]
+  [0, 1]
+
+=== CONTOH MATRIKS SINGULAR ===
+Determinan = 0, rank = 1
+R1 <-> R2
+  [2, 4]
+  [1, 2]
+R1 <- R1 / (2)
+  [1, 2]
+  [1, 2]
+R2 <- R2 - (1)R1
+  [1, 2]
+  [0, 0]
+RREF:
+  [1, 2]
+  [0, 0]
+Interpretasi: bidang dipetakan menjadi garis; luas hasil nol.

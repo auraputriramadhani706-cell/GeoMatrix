@@ -1,0 +1,5 @@
+# Python 3.10+; hanya standard library, tidak ada dependensi eksternal.
+streamlit
+numpy
+matplotlib
+pandas

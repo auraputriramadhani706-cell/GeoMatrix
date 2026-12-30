@@ -1,0 +1,22 @@
+test_all_objects_have_positive_area (test_algorithms.GeoMatrixTests.test_all_objects_have_positive_area) ... ok
+test_bad_dimensions (test_algorithms.GeoMatrixTests.test_bad_dimensions) ... ok
+test_dataset_obe (test_algorithms.GeoMatrixTests.test_dataset_obe) ... ok
+test_dataset_transformations (test_algorithms.GeoMatrixTests.test_dataset_transformations) ... ok
+test_input_unchanged (test_algorithms.GeoMatrixTests.test_input_unchanged) ... ok
+test_invalid_area (test_algorithms.GeoMatrixTests.test_invalid_area) ... ok
+test_invalid_matrix (test_algorithms.GeoMatrixTests.test_invalid_matrix) ... ok
+test_invalid_object_and_reflection (test_algorithms.GeoMatrixTests.test_invalid_object_and_reflection) ... ok
+test_noncommutative (test_algorithms.GeoMatrixTests.test_noncommutative) ... ok
+test_object_copy (test_algorithms.GeoMatrixTests.test_object_copy) ... ok
+test_rectangular_multiplication (test_algorithms.GeoMatrixTests.test_rectangular_multiplication) ... ok
+test_reflection_factory (test_algorithms.GeoMatrixTests.test_reflection_factory) ... ok
+test_rotation_factory (test_algorithms.GeoMatrixTests.test_rotation_factory) ... ok
+test_row_swap_logged (test_algorithms.GeoMatrixTests.test_row_swap_logged) ... ok
+test_scaling_factory (test_algorithms.GeoMatrixTests.test_scaling_factory) ... ok
+test_shear_factory (test_algorithms.GeoMatrixTests.test_shear_factory) ... ok
+test_tolerance (test_algorithms.GeoMatrixTests.test_tolerance) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.002s
+
+OK

@@ -1,0 +1,22 @@
+{
+  "description": "Kasus uji sintetis GeoMatrix; nilai expected ditentukan dari rumus matematika, bukan output fungsi yang sedang diuji.",
+  "transformations": [
+    {"id":"T01","name":"Identitas pada segitiga","object":"Segitiga","T":[[1,0],[0,1]],"expected_P":[[0,4,2],[0,0,3]],"expected_det":1,"expected_rank":2,"expected_area":6},
+    {"id":"T02","name":"Scaling 2x pada huruf L","object":"Huruf L","T":[[2,0],[0,2]],"expected_P":[[0,8,8,2,2,0],[0,0,2,2,10,10]],"expected_det":4,"expected_rank":2,"expected_area":32},
+    {"id":"T03","name":"Rotasi positif 90 derajat","object":"Segitiga","T":[[0,-1],[1,0]],"expected_P":[[0,0,-3],[0,4,2]],"expected_det":1,"expected_rank":2,"expected_area":6},
+    {"id":"T04","name":"Refleksi sumbu X","object":"Segitiga","T":[[1,0],[0,-1]],"expected_P":[[0,4,2],[0,0,-3]],"expected_det":-1,"expected_rank":2,"expected_area":6},
+    {"id":"T05","name":"Shear horizontal k=1","object":"Segitiga","T":[[1,1],[0,1]],"expected_P":[[0,4,5],[0,0,3]],"expected_det":1,"expected_rank":2,"expected_area":6},
+    {"id":"T06","name":"Singular rank 1","object":"Segitiga","T":[[1,2],[2,4]],"expected_P":[[0,4,8],[0,8,16]],"expected_det":0,"expected_rank":1,"expected_area":0},
+    {"id":"T07","name":"Matriks nol rank 0","object":"Segitiga","T":[[0,0],[0,0]],"expected_P":[[0,0,0],[0,0,0]],"expected_det":0,"expected_rank":0,"expected_area":0},
+    {"id":"T08","name":"Scaling nonuniform","object":"Persegi","T":[[0.5,0],[0,2]],"expected_P":[[0,1.5,1.5,0],[0,0,6,6]],"expected_det":1,"expected_rank":2,"expected_area":9},
+    {"id":"T09","name":"Refleksi y=x","object":"Persegi panjang","T":[[0,1],[1,0]],"expected_P":[[0,0,2,2],[0,4,4,0]],"expected_det":-1,"expected_rank":2,"expected_area":8}
+  ],
+  "obe": [
+    {"id":"O01","matrix":[[2,1],[1,1]],"expected_rref":[[1,0],[0,1]],"expected_rank":2},
+    {"id":"O02","matrix":[[1,2],[2,4]],"expected_rref":[[1,2],[0,0]],"expected_rank":1},
+    {"id":"O03","matrix":[[0,0],[0,0]],"expected_rref":[[0,0],[0,0]],"expected_rank":0},
+    {"id":"O04","matrix":[[0,1],[1,2]],"expected_rref":[[1,0],[0,1]],"expected_rank":2},
+    {"id":"O05","matrix":[[1,2,3],[2,4,6],[0,1,1]],"expected_rref":[[1,0,1],[0,1,1],[0,0,0]],"expected_rank":2},
+    {"id":"O06","matrix":[[0,2,4],[0,0,0]],"expected_rref":[[0,1,2],[0,0,0]],"expected_rank":1}
+  ]
+}
